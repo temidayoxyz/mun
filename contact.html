@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book — Mun</title>
+  <meta name="description" content="Book an appointment at Mun dental clinic in Østerbro, Copenhagen." />
+  <link rel="canonical" href="https://temidayoxyz.github.io/mun/contact.html" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="kicker">Book</p>
+        <h1>Your first visit,<br />in under a week</h1>
+        <p class="lede">Appointments are available most weekdays, and emergency slots are held daily. Write to us with your preferred day and time.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info rv">
+            <dl>
+              <div class="row">
+                <dt>Clinic</dt>
+                <dd>Østerbrogade 91<br />2100 København Ø<br />Denmark</dd>
+              </div>
+              <div class="row">
+                <dt>Hours</dt>
+                <dd>Mon–Thu 08:00–18:00<br />Fri 08:00–14:00</dd>
+              </div>
+              <div class="row">
+                <dt>Phone</dt>
+                <dd><a href="tel:+4535309100">+45 35 30 91 00</a></dd>
+              </div>
+              <div class="row">
+                <dt>Email</dt>
+                <dd><a href="mailto:hej@mun-tand.dk">hej@mun-tand.dk</a></dd>
+              </div>
+              <div class="row">
+                <dt>Emergencies</dt>
+                <dd>30-minute slots held daily<br />Call before 09:00</dd>
+              </div>
+            </dl>
+          </div>
+
+          <form class="contact-form rv" id="contactForm" aria-label="Booking form">
+            <div>
+              <label for="cf-name">Name</label>
+              <input id="cf-name" type="text" required autocomplete="name" />
+            </div>
+            <div>
+              <label for="cf-email">Email</label>
+              <input id="cf-email" type="email" required autocomplete="email" />
+            </div>
+            <div>
+              <label for="cf-type">What do you need?</label>
+              <select id="cf-type">
+                <option value="checkup">Check-up &amp; clean</option>
+                <option value="pain">Something hurts</option>
+                <option value="new">New patient, first visit</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="cf-message">Preferred time</label>
+              <textarea id="cf-message" placeholder="e.g. 'Tuesday after 15:00, or Thursday morning'" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-solid" style="justify-self:start">Request appointment</button>
+            <p class="form-note">We confirm within one working day.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+  <script type="module" src="/src/pages/contact.js"></script>
+</body>
+</html>
